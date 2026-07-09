@@ -1,0 +1,44 @@
+# Render Blueprint for the MediCrew Adherence API.
+#
+# Deploy: connect this repo in the Render dashboard and use "Blueprint",
+# or run `render blueprint launch` after `render login`.
+#
+# Required secret env vars (set in the Render dashboard -> Environment):
+#   MEDICREW_API_KEY        - generate: python -c "import secrets;print(secrets.token_urlsafe(32))"
+#   MEDICREW_GEMINI_API_KEY - only if enabling CrewAI (MEDICREW_USE_CREWAI=true)
+#
+# Optional hardening (already secure-by-default):
+#   MEDICREW_ALLOWED_ORIGINS - comma list of frontend origins (default "*")
+#   MEDICREW_TRUSTED_HOSTS  - comma list of allowed Host headers
+#   MEDICREW_MAX_REQUEST_BYTES, MEDICREW_RATE_LIMIT_PER_WINDOW, ...
+
+services:
+  - type: web
+    name: medicrew-adherence-api
+    runtime: python
+    pythonVersion: "3.12"
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: MEDICREW_APP_NAME
+        value: MediCrew Adherence API
+      - key: MEDICREW_API_VERSION
+        value: v1
+      - key: MEDICREW_RISK_MODEL
+        value: auto
+      - key: MEDICREW_MAX_REQUEST_BYTES
+        value: "1000000"
+      - key: MEDICREW_RATE_LIMIT_PER_WINDOW
+        value: "120"
+      - key: MEDICREW_RATE_LIMIT_WINDOW_SECONDS
+        value: "60"
+      - key: MEDICREW_ENABLE_SECURITY_HEADERS
+        value: "true"
+      - key: MEDICREW_API_KEY
+        sync: false
+      - key: MEDICREW_GEMINI_API_KEY
+        sync: false

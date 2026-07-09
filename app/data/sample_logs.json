@@ -1,0 +1,426 @@
+{
+  "patient_id": "P-1001",
+  "medication_name": "Metformin",
+  "doses": [
+    {
+      "date": "2026-06-01",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:01",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-01",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "20:56",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-02",
+      "scheduled_time": "09:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-02",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-03",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "08:56",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-03",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-04",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:07",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-04",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-05",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:12",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-05",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-06",
+      "scheduled_time": "09:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-06",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "21:06",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-07",
+      "scheduled_time": "09:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-07",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "20:59",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-08",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:06",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-08",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "21:10",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-09",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:06",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-09",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-10",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:14",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-10",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-11",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:43",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-11",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "21:10",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-12",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:01",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-12",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "21:06",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-13",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:13",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-13",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "20:56",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-14",
+      "scheduled_time": "09:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-14",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-15",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:04",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-15",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "20:56",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-16",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "08:59",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-16",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-17",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:05",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-17",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-18",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:03",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-18",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-19",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "08:58",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-19",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "21:04",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-20",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "08:55",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-20",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "21:06",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-21",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:07",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-21",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "21:12",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-22",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:02",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-22",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-23",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "08:56",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-23",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-24",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "08:55",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-24",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-25",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:12",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-25",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-26",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:02",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-26",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "21:14",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-27",
+      "scheduled_time": "09:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-27",
+      "scheduled_time": "21:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-28",
+      "scheduled_time": "09:00",
+      "taken": false,
+      "taken_time": null,
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-28",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "20:55",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-29",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:38",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-29",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "21:14",
+      "period": "evening"
+    },
+    {
+      "date": "2026-06-30",
+      "scheduled_time": "09:00",
+      "taken": true,
+      "taken_time": "09:00",
+      "period": "morning"
+    },
+    {
+      "date": "2026-06-30",
+      "scheduled_time": "21:00",
+      "taken": true,
+      "taken_time": "21:10",
+      "period": "evening"
+    }
+  ]
+}
